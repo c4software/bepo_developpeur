@@ -734,7 +734,7 @@
        x="889.51935"
        y="238.80505"
        style="font-size:20px;line-height:0%;font-family:'DejaVu Sans Mono';fill:#008000"
-       id="text104">,</text>
+       id="text104"></text>
     <text
        x="729.97858"
        y="217.40254"
@@ -1041,7 +1041,7 @@
        style="font-size:20px;line-height:0%;font-family:'DejaVu Sans Mono';fill:#003eff"
        id="text228"
        inkscape:export-xdpi="96"
-       inkscape:export-ydpi="96">’</text>
+       inkscape:export-ydpi="96">—</text>
     <text
        x="453.14709"
        y="420.38791"
@@ -1191,7 +1191,7 @@
        x="739.22491"
        y="377.37671"
        style="font-size:20px;line-height:0%;font-family:'DejaVu Sans Mono';fill:#003eff"
-       id="text144">·</text>
+       id="text144"></text>
     <text
        x="247.47412"
        y="378.92401"
@@ -1228,26 +1228,22 @@
        id="text176-8">(</text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="48.222023"
-       y="175.14236"
-       id="text3570"><tspan
-         sodipodi:role="line"
-         id="tspan3572"
-         x="48.222023"
-         y="175.14236"
-         style="font-size:20px;line-height:1.25">'</tspan></text>
+       x="48.22"
+       y="175.14"
+       style="font-size:20px;line-height:0%;font-family:'DejaVu Sans Mono';fill:#000000"
+       id="text3570">$</text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#003eff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="59.797691"
-       y="167.38168"
-       id="text3574"><tspan
-         sodipodi:role="line"
-         id="tspan3576"
-         x="59.797691"
-         y="167.38168"
-         style="font-size:13.33333302px;line-height:1.25;fill:#003eff;fill-opacity:1">exp</tspan></text>
+       x="73.22"
+       y="175.14"
+       style="font-size:20px;line-height:0%;font-family:'DejaVu Sans Mono';fill:#003eff"
+       id="text3574">/</text>
+    <text
+       xml:space="preserve"
+       x="48.22"
+       y="150.14"
+       style="font-size:20px;line-height:0%;font-family:'DejaVu Sans Mono';fill:#ff0000"
+       id="textdiese">#</text>
     <rect
        style="fill:#000000;fill-opacity:1"
        id="rect4344"
@@ -1338,7 +1334,7 @@
          y="241.95108"
          x="730.39844"
          id="tspan4366"
-         sodipodi:role="line">-</tspan></text>
+         sodipodi:role="line"></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"

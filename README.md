@@ -25,7 +25,7 @@ L'installation dans Hyprland se réalise de la façon suivante :
 ```sh
 cd /usr/share/X11/xkb/symbols
 sudo wget https://raw.githubusercontent.com/c4software/bepo_developpeur/master/linux/bepoDev
-cp bepoDev custom
+sudo cp bepoDev custom
 ```
 
 Puis dans la configuration de Hyprland (`hyprland.conf`) :
@@ -116,11 +116,16 @@ Ou via l'extension Gnome : [https://github.com/c4software/xkbswitcher](https://g
 
 ### OSX
 
-Déplacer le fichier .keylayout dans le dossier `/Library/Keyboard Layouts/`. Déposer dans la disposition dans le dossier global permet de l'avoir des l'écran de login, ainsi que dans les champs de saisie de mot de passe.
+L'installation se fait dans le dossier global `/Library/Keyboard Layouts/` : la disposition est alors disponible pour tous les utilisateurs de la machine.
 
-⚠️ Attention Safari à l'air de corrompre le fichier .keylayout « le plus simple » c'est de récupérer le fichier avec wget :
+⚠️ Attention Safari à l'air de corrompre le fichier .keylayout « le plus simple » c'est de récupérer le fichier avec curl (présent de base sur macOS) :
 
 ```sh
-cd /Library/Keyboard\ Layouts
-sudo wget https://raw.githubusercontent.com/c4software/bepo_developpeur/master/osx/bepoDev11.keylayout
+sudo curl -fL -o "/Library/Keyboard Layouts/bepoDev11.keylayout" https://raw.githubusercontent.com/c4software/bepo_developpeur/master/osx/bepoDev11.keylayout
+sudo chown root:wheel "/Library/Keyboard Layouts/bepoDev11.keylayout"
+sudo chmod 644 "/Library/Keyboard Layouts/bepoDev11.keylayout"
 ```
+
+Redémarrer, puis ajouter « BepoDev 1.1 » dans Réglages Système > Clavier > Méthodes de saisie.
+
+⚠️ Écran de login : la disposition n'y est pas garantie. Pour tenter de l'avoir, activer l'affichage du menu de saisie dans la fenêtre d'ouverture de session. Sur les versions récentes de macOS, des utilisateurs signalent que les dispositions tierces n'y apparaissent pas, ou plus après un redémarrage. Garder une disposition Apple activée (et un mot de passe que l'on sait taper avec) pour ne pas se retrouver bloqué, en particulier avec FileVault.

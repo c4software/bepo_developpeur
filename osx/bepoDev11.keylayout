@@ -107,23 +107,23 @@
         </keyMap>
         <keyMap index="4" baseMapSet="ISO" baseIndex="4">
             <!-- option -->
-            <key code="50" output=""/>
+            <key code="50" action="/"/>
         </keyMap>
         <keyMap index="5" baseMapSet="ISO" baseIndex="5">
             <!-- shift option -->
-            <key code="50" output=""/>
+            <key code="50" action="^"/>
         </keyMap>
         <keyMap index="6" baseMapSet="ISO" baseIndex="6">
             <!-- shift option caps lock -->
-            <key code="50" output=""/>
+            <key code="50" action="^"/>
         </keyMap>
         <keyMap index="7" baseMapSet="ISO" baseIndex="7">
             <!-- option caps lock -->
-            <key code="50" output=""/>
+            <key code="50" action="/"/>
         </keyMap>
         <keyMap index="8" baseMapSet="ISO" baseIndex="8">
             <!-- option command -->
-            <key code="50" output=""/>
+            <key code="50" action="/"/>
         </keyMap>
         <keyMap index="9" baseMapSet="ISO" baseIndex="9">
             <!-- control -->
@@ -140,10 +140,10 @@
             <key code="4" action="c"/>
             <key code="5" action=","/>
             <key code="6" action="à"/>
-            <key code="7" action="t 6"/>
-            <key code="8" action="r 2"/>
+            <key code="7" action="y"/>
+            <key code="8" action="x"/>
             <key code="9" action="."/>
-            <key code="10" action="$"/>
+            <key code="10" action="ê"/>
             <key code="11" action="k"/>
             <key code="12" action="b"/>
             <key code="13" action="é"/>
@@ -318,8 +318,8 @@
             <key code="4" action="C"/>
             <key code="5" action=";"/>
             <key code="6" action="À"/>
-            <key code="7" action="T 1"/>
-            <key code="8" action="R 1"/>
+            <key code="7" action="Y"/>
+            <key code="8" action="X"/>
             <key code="9" action=":"/>
             <key code="10" action="#"/>
             <key code="11" action="K"/>
@@ -495,10 +495,10 @@
             <key code="4" action="C"/>
             <key code="5" action=","/>
             <key code="6" action="À"/>
-            <key code="7" action="T"/>
-            <key code="8" action="R"/>
+            <key code="7" action="Y"/>
+            <key code="8" action="X"/>
             <key code="9" action="."/>
-            <key code="10" action="$"/>
+            <key code="10" action="ê"/>
             <key code="11" action="K"/>
             <key code="12" action="B"/>
             <key code="13" action="É"/>
@@ -669,8 +669,8 @@
             <key code="4" action="c"/>
             <key code="5" action=";"/>
             <key code="6" action="à"/>
-            <key code="7" action="t"/>
-            <key code="8" action="r"/>
+            <key code="7" action="y"/>
+            <key code="8" action="x"/>
             <key code="9" action=":"/>
             <key code="10" action="#"/>
             <key code="11" action="k"/>
@@ -846,7 +846,7 @@
             <key code="7" action="exposant 6"/>
             <key code="8" action="breve 3"/>
             <key code="9" action="…"/>
-            <key code="10" action="–"/>
+            <key code="10" action="/"/>
             <key code="11" action="~"/>
             <key code="12" action="|"/>
             <key code="13" action="aigu"/>
@@ -1023,7 +1023,7 @@
             <key code="7" action="™ 4"/>
             <key code="8" action="® 1"/>
             <key code="9" action="·"/>
-            <key code="10" action="¶"/>
+            <key code="10" action="^"/>
             <key code="11" action="‑"/>
             <key code="12" action="_"/>
             <key code="13" action="♥"/>
@@ -1200,7 +1200,7 @@
             <key code="7" action="™"/>
             <key code="8" action="®"/>
             <key code="9" action="·"/>
-            <key code="10" action="¶"/>
+            <key code="10" action="^"/>
             <key code="11" action="‑"/>
             <key code="12" action="_"/>
             <key code="13" action="♥"/>
@@ -1374,7 +1374,7 @@
             <key code="7" action="exposant"/>
             <key code="8" action="breve"/>
             <key code="9" action="…"/>
-            <key code="10" action="–"/>
+            <key code="10" action="/"/>
             <key code="11" action="~"/>
             <key code="12" action="|"/>
             <key code="13" action="aigu"/>
@@ -1548,7 +1548,7 @@
             <key code="7" action="exposant"/>
             <key code="8" action="breve"/>
             <key code="9" action="…"/>
-            <key code="10" action="–"/>
+            <key code="10" action="/"/>
             <key code="11" action="~"/>
             <key code="12" action="|"/>
             <key code="13" action="aigu"/>
@@ -1890,103 +1890,6 @@
         </keyMap>
     </keyMapSet>
     <actions>
-        <action id="">
-            <when state="none" output=""/>
-            <when state="aigu" output=""/>
-            <when state="aigubarre" output=""/>
-            <when state="aigubreve" output=""/>
-            <when state="aigucedille" output=""/>
-            <when state="aigucorne" output=""/>
-            <when state="aigumacron" output=""/>
-            <when state="aigupoint" output=""/>
-            <when state="aigurond" output=""/>
-            <when state="aigutilde" output=""/>
-            <when state="aigutrema" output=""/>
-            <when state="barre" output=""/>
-            <when state="barrelatin" output=""/>
-            <when state="barreraye" output=""/>
-            <when state="breve" output=""/>
-            <when state="brevecedille" output=""/>
-            <when state="brevecrochet" output=""/>
-            <when state="breveinverse" output=""/>
-            <when state="brevepoint" output=""/>
-            <when state="brevetilde" output=""/>
-            <when state="calligraphique" output=""/>
-            <when state="caron" output=""/>
-            <when state="caronlatin" output=""/>
-            <when state="caronpoint" output=""/>
-            <when state="caronsouscrit" output=""/>
-            <when state="carontrema" output=""/>
-            <when state="cedille" output=""/>
-            <when state="circonflexe" output=""/>
-            <when state="circonflexeaigu" output=""/>
-            <when state="circonflexecrochet" output=""/>
-            <when state="circonflexegrave" output=""/>
-            <when state="circonflexepoint" output=""/>
-            <when state="circonflexesouscrit" output=""/>
-            <when state="circonflexetilde" output=""/>
-            <when state="corne" output=""/>
-            <when state="cornecrochet" output=""/>
-            <when state="cornepointsouscrit" output=""/>
-            <when state="crochet" output=""/>
-            <when state="crochetlatin" output=""/>
-            <when state="crosse" output=""/>
-            <when state="doubleaigu" output=""/>
-            <when state="doublebarre" output=""/>
-            <when state="doublegrave" output=""/>
-            <when state="doubleraye" output=""/>
-            <when state="doublerayelatin" output=""/>
-            <when state="doubletilde" output=""/>
-            <when state="doubletrait" output=""/>
-            <when state="exposant" output=""/>
-            <when state="gotiques" output=""/>
-            <when state="gotiquesgras" output=""/>
-            <when state="gras" output=""/>
-            <when state="grasitalique" output=""/>
-            <when state="grave" output=""/>
-            <when state="gravebreve" output=""/>
-            <when state="gravecorne" output=""/>
-            <when state="gravemacron" output=""/>
-            <when state="gravetrema" output=""/>
-            <when state="grec" output=""/>
-            <when state="grecaigu" output=""/>
-            <when state="grectrema" output=""/>
-            <when state="grectremaaigu" output=""/>
-            <when state="indices" output=""/>
-            <when state="italique" output=""/>
-            <when state="latin" output=""/>
-            <when state="latinexposant" output=""/>
-            <when state="latinpoint" output=""/>
-            <when state="macron" output=""/>
-            <when state="macronogonek" output=""/>
-            <when state="macronpointsouscrit" output=""/>
-            <when state="macronpointsuscrit" output=""/>
-            <when state="macronsouscrit" output=""/>
-            <when state="monnaie" output=""/>
-            <when state="ogonek" output=""/>
-            <when state="points" output=""/>
-            <when state="pointsouscrit" output=""/>
-            <when state="pointsouscritcorne" output=""/>
-            <when state="pointsuscrit" output=""/>
-            <when state="raye" output=""/>
-            <when state="rayelatin" output=""/>
-            <when state="rayepoint" output=""/>
-            <when state="rond" output=""/>
-            <when state="rondsouscrit" output=""/>
-            <when state="scientifique" output=""/>
-            <when state="scientifiquebarre" output=""/>
-            <when state="scriptes" output=""/>
-            <when state="tilde" output=""/>
-            <when state="tildebarre" output=""/>
-            <when state="tildecorne" output=""/>
-            <when state="tildeinscrit" output=""/>
-            <when state="tildemacron" output=""/>
-            <when state="trema" output=""/>
-            <when state="tremamacron" output=""/>
-            <when state="tremasouscrit" output=""/>
-            <when state="trematilde" output=""/>
-            <when state="virgule" output=""/>
-        </action>
         <action id="!">
             <when state="none" output="!"/>
             <when state="latin" output="‽"/>
